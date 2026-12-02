@@ -3,8 +3,13 @@ name: Export Garmin
 
 on:
   schedule:
-    # 7 h 00 UTC = 8 h heure d'hiver à Paris (9 h l'été) ; GitHub peut décaler de ~1 h
-    - cron: "0 7 * * *"
+    # GitHub décale les tâches planifiées « pile à l'heure » (jusqu'à 3 h 20 constatés ici).
+    # Deux passages à des minutes creuses, en UTC (heure d'hiver Paris = UTC + 1, été = UTC + 2) :
+    # 1er passage 5 h 17 UTC (6 h 17 Paris l'hiver) ; 2e passage 6 h 43 UTC (7 h 43 Paris l'hiver)
+    # pour récupérer la VFC si la montre n'avait pas encore synchronisé au 1er.
+    # Les deux passages sont sans risque : une valeur absente n'efface jamais une valeur déjà exportée.
+    - cron: "17 5 * * *"
+    - cron: "43 6 * * *"
   workflow_dispatch:
     inputs:
       jours:
