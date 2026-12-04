@@ -738,10 +738,21 @@
   "startTimestampLocal": "2026-12-03T00:00:00.0"
  },
  {
+  "bodyBatteryActivityEvent": [
+   {
+    "bodyBatteryImpact": 60,
+    "durationInMilliseconds": 23160000,
+    "eventStartTimeGmt": "2026-12-03T23:46:35.0",
+    "eventType": "SLEEP",
+    "feedbackType": "NONE",
+    "shortFeedback": "NONE",
+    "timezoneOffset": 3600000
+   }
+  ],
   "bodyBatteryDynamicFeedbackEvent": {
    "bodyBatteryLevel": "MODERATE",
-   "eventTimestampGmt": "2026-12-04T05:35:28.0",
-   "feedbackLongType": "EARLY_MORNING_NO_DATA",
+   "eventTimestampGmt": "2026-12-04T06:13:04.0",
+   "feedbackLongType": "EARLY_MORNING_HIGH_MODERATE_BB_BEFORE_SLEEP_AT_LEAST_2_CATEGORY_LOWER_GOOD_RECOVERY_SCORE",
    "feedbackShortType": null
   },
   "bodyBatteryValueDescriptorDTOList": [
@@ -760,37 +771,37 @@
     5
    ],
    [
-    1796347260000,
-    15
+    1796347980000,
+    17
    ],
    [
-    1796347440000,
-    15
+    1796348520000,
+    18
    ],
    [
-    1796355720000,
-    43
+    1796357880000,
+    46
    ],
    [
-    1796356080000,
-    43
+    1796358240000,
+    46
    ],
    [
-    1796364360000,
-    64
+    1796366520000,
+    68
    ]
   ],
-  "charged": 60,
+  "charged": 63,
   "date": "2026-12-04",
-  "drained": 0,
+  "drained": 2,
   "endOfDayBodyBatteryDynamicFeedbackEvent": {
    "bodyBatteryLevel": "HIGH",
    "eventTimestampGmt": "2026-12-04T02:14:54.0",
    "feedbackLongType": "SLEEP_TIME_PASSED_STRESSFUL_AND_INACTIVE",
    "feedbackShortType": "SLEEP_TIME_PASSED_STRESSFUL_AND_INACTIVE"
   },
-  "endTimestampGMT": "2026-12-04T06:12:00.0",
-  "endTimestampLocal": "2026-12-04T07:12:00.0",
+  "endTimestampGMT": "2026-12-04T07:06:00.0",
+  "endTimestampLocal": "2026-12-04T08:06:00.0",
   "startTimestampGMT": "2026-12-03T23:00:00.0",
   "startTimestampLocal": "2026-12-04T00:00:00.0"
  }

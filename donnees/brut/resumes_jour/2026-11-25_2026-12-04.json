@@ -1235,12 +1235,24 @@
   },
   {
    "bodyBattery": {
-    "chargedValue": 60,
-    "drainedValue": 0,
+    "activityEvents": [
+     {
+      "bodyBatteryImpact": 60,
+      "deviceId": 3462759976,
+      "durationInMillis": 23160000,
+      "eventStartTimeGmt": "2026-12-03T23:46:35.0",
+      "eventStartTimeLocal": "2026-12-04T00:46:35.0",
+      "eventType": "SLEEP",
+      "feedbackType": "NONE",
+      "shortFeedback": "NONE"
+     }
+    ],
+    "chargedValue": 63,
+    "drainedValue": 2,
     "dynamicFeedbackEvent": {
      "bodyBatteryLevel": "MODERATE",
-     "eventTimestampGmt": "2026-12-04T05:35:28.0",
-     "feedbackLongType": "EARLY_MORNING_NO_DATA"
+     "eventTimestampGmt": "2026-12-04T06:13:04.0",
+     "feedbackLongType": "EARLY_MORNING_HIGH_MODERATE_BB_BEFORE_SLEEP_AT_LEAST_2_CATEGORY_LOWER_GOOD_RECOVERY_SCORE"
     },
     "endOfDayDynamicFeedbackEvent": {
      "bodyBatteryLevel": "HIGH",
@@ -1249,17 +1261,17 @@
      "feedbackShortType": "SLEEP_TIME_PASSED_STRESSFUL_AND_INACTIVE"
     },
     "featureVersion": "3.0",
-    "latestValue": 65,
-    "maxValue": 65,
+    "latestValue": 66,
+    "maxValue": 68,
     "minValue": 5
    },
    "calendarDate": "2026-12-04",
    "calories": {
-    "burnedActive": 3,
-    "burnedResting": 607,
-    "burnedTotal": 610,
+    "burnedActive": 4,
+    "burnedResting": 683,
+    "burnedTotal": 687,
     "consumedGoal": 2140,
-    "consumedRemaining": 2143
+    "consumedRemaining": 2144
    },
    "heartRate": {
     "maxValue": 87,
@@ -1287,9 +1299,9 @@
     },
     "pushes": {},
     "steps": {
-     "distanceInMeters": 191.0,
+     "distanceInMeters": 239.0,
      "goal": 20000,
-     "value": 243
+     "value": 303
     }
    },
    "pulseOx": {
@@ -1302,38 +1314,39 @@
    },
    "respiration": {
     "algorithmVersion": 200,
-    "latestTimestampGmt": "2026-12-04T06:12:00.0",
-    "latestValue": 8,
+    "avgValue": 12,
+    "latestTimestampGmt": "2026-12-04T07:01:00.0",
+    "latestValue": 12,
     "maxValue": 16,
     "minValue": 8
    },
    "source": "garmin",
    "stress": {
-    "activityDurationInMillis": 600000,
-    "activityProportion": 0.02,
+    "activityDurationInMillis": 780000,
+    "activityProportion": 0.03,
     "avgLevel": 19,
-    "highStressDurationInMillis": 420000,
+    "highStressDurationInMillis": 480000,
     "highStressProportion": 0.02,
-    "lowStressDurationInMillis": 2280000,
+    "lowStressDurationInMillis": 2580000,
     "lowStressProportion": 0.09,
     "maxLevel": 87,
-    "mediumStressDurationInMillis": 1740000,
+    "mediumStressDurationInMillis": 1860000,
     "mediumStressProportion": 0.07,
     "qualifier": "unknown",
-    "restDurationInMillis": 19200000,
+    "restDurationInMillis": 21600000,
     "restProportion": 0.76,
-    "totalDurationInMillis": 25140000,
-    "uncategorizedDurationInMillis": 900000,
-    "uncategorizedProportion": 0.04
+    "totalDurationInMillis": 28260000,
+    "uncategorizedDurationInMillis": 960000,
+    "uncategorizedProportion": 0.03
    },
    "userProfilePk": 120149354,
    "uuid": "44f0dbf6-34eb-4c17-9900-09d877650761",
    "wellnessChronology": {
-    "endTimestampGmt": "2026-12-04T06:12:00.0",
-    "endTimestampLocal": "2026-12-04T07:12:00.0",
+    "endTimestampGmt": "2026-12-04T07:06:00.0",
+    "endTimestampLocal": "2026-12-04T08:06:00.0",
     "startTimestampGmt": "2026-12-03T23:00:00.0",
     "startTimestampLocal": "2026-12-04T00:00:00.0",
-    "totalDurationInMillis": 25920000
+    "totalDurationInMillis": 29160000
    }
   }
  ]
