@@ -1,0 +1,102 @@
+[
+ {
+  "calendarDate": "2026-11-25",
+  "values": {
+   "highStressDuration": 1800,
+   "lowStressDuration": 14220,
+   "mediumStressDuration": 7140,
+   "overallStressLevel": 26,
+   "restStressDuration": 42120
+  }
+ },
+ {
+  "calendarDate": "2026-11-26",
+  "values": {
+   "highStressDuration": 4080,
+   "lowStressDuration": 15780,
+   "mediumStressDuration": 7500,
+   "overallStressLevel": 30,
+   "restStressDuration": 37380
+  }
+ },
+ {
+  "calendarDate": "2026-11-27",
+  "values": {
+   "highStressDuration": 2700,
+   "lowStressDuration": 15180,
+   "mediumStressDuration": 9000,
+   "overallStressLevel": 28,
+   "restStressDuration": 38820
+  }
+ },
+ {
+  "calendarDate": "2026-11-28",
+  "values": {
+   "highStressDuration": 4080,
+   "lowStressDuration": 17640,
+   "mediumStressDuration": 17880,
+   "overallStressLevel": 37,
+   "restStressDuration": 28800
+  }
+ },
+ {
+  "calendarDate": "2026-11-29",
+  "values": {
+   "highStressDuration": 1500,
+   "lowStressDuration": 10620,
+   "mediumStressDuration": 4020,
+   "overallStressLevel": 22,
+   "restStressDuration": 49320
+  }
+ },
+ {
+  "calendarDate": "2026-11-30",
+  "values": {
+   "highStressDuration": 1020,
+   "lowStressDuration": 17340,
+   "mediumStressDuration": 8760,
+   "overallStressLevel": 25,
+   "restStressDuration": 47520
+  }
+ },
+ {
+  "calendarDate": "2026-12-01",
+  "values": {
+   "highStressDuration": 5820,
+   "lowStressDuration": 19320,
+   "mediumStressDuration": 9300,
+   "overallStressLevel": 33,
+   "restStressDuration": 30000
+  }
+ },
+ {
+  "calendarDate": "2026-12-02",
+  "values": {
+   "highStressDuration": 2520,
+   "lowStressDuration": 22800,
+   "mediumStressDuration": 13320,
+   "overallStressLevel": 33,
+   "restStressDuration": 29280
+  }
+ },
+ {
+  "calendarDate": "2026-12-03",
+  "values": {
+   "highStressDuration": 15180,
+   "lowStressDuration": 10500,
+   "mediumStressDuration": 10380,
+   "overallStressLevel": 41,
+   "restStressDuration": 30000
+  }
+ },
+ {
+  "calendarDate": "2026-12-04",
+  "values": {
+   "highStressDuration": 420,
+   "lowStressDuration": 2280,
+   "mediumStressDuration": 1740,
+   "overallStressLevel": 19,
+   "restStressDuration": 19200
+  }
+ }
+]

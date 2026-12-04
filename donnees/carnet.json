@@ -869,9 +869,17 @@
    "vfc_nuit_ms": 89,
    "fc_repos_bpm": 47,
    "sommeil_h": 7.28,
-   "stress_moyen": 17,
+   "stress_moyen": 41,
    "body_battery_max": 87,
-   "pas": 517
+   "pas": 8685
+  },
+  "2026-12-04": {
+   "vfc_nuit_ms": 89,
+   "fc_repos_bpm": 47,
+   "sommeil_h": 6.37,
+   "stress_moyen": 19,
+   "body_battery_max": 65,
+   "pas": 243
   }
  },
  "seances": {
@@ -2655,11 +2663,24 @@
    "dplus_m": 155.0,
    "fc_moy": 148.0,
    "fc_max": 168.0
+  },
+  "25280668833": {
+   "id": 25280668833,
+   "date": "2026-12-03",
+   "heure": "13:22",
+   "nom": "Caen - 5x30/30",
+   "type_garmin": "running",
+   "categorie": "Course",
+   "duree_min": 24.2,
+   "km": 4.52,
+   "dplus_m": 27.0,
+   "fc_moy": 151.0,
+   "fc_max": 182.0
   }
  },
- "mis_a_jour": "2026-12-03T10:21:59+01:00",
+ "mis_a_jour": "2026-12-04T07:22:23+01:00",
  "derniere_fenetre": {
-  "debut": "2026-11-24",
-  "fin": "2026-12-03"
+  "debut": "2026-11-25",
+  "fin": "2026-12-04"
  }
 }
