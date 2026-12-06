@@ -88,5 +88,15 @@
    "overallStressLevel": 30,
    "restStressDuration": 33720
   }
+ },
+ {
+  "calendarDate": "2026-12-06",
+  "values": {
+   "highStressDuration": 420,
+   "lowStressDuration": 2220,
+   "mediumStressDuration": 1200,
+   "overallStressLevel": 19,
+   "restStressDuration": 23100
+  }
  }
 ]

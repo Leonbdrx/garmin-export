@@ -52,5 +52,11 @@
   "stepGoal": 20000,
   "totalDistance": 26005,
   "totalSteps": 26870
+ },
+ {
+  "calendarDate": "2026-12-06",
+  "stepGoal": 20000,
+  "totalDistance": 144,
+  "totalSteps": 139
  }
 ]
