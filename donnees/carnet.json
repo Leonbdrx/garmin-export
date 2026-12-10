@@ -917,9 +917,17 @@
    "vfc_nuit_ms": 81,
    "fc_repos_bpm": 47,
    "sommeil_h": 8.1,
-   "stress_moyen": 21,
+   "stress_moyen": 30,
    "body_battery_max": 81,
-   "pas": 496
+   "pas": 10903
+  },
+  "2026-12-10": {
+   "vfc_nuit_ms": 87,
+   "fc_repos_bpm": 44,
+   "sommeil_h": 7.21,
+   "stress_moyen": 11,
+   "body_battery_max": 100,
+   "pas": 330
   }
  },
  "seances": {
@@ -2781,11 +2789,24 @@
    "dplus_m": 50.0,
    "fc_moy": 155.0,
    "fc_max": 176.0
+  },
+  "25341866555": {
+   "id": 25341866555,
+   "date": "2026-12-09",
+   "heure": "13:05",
+   "nom": "Caen Course à pied",
+   "type_garmin": "running",
+   "categorie": "Course",
+   "duree_min": 44.6,
+   "km": 8.34,
+   "dplus_m": 67.0,
+   "fc_moy": 146.0,
+   "fc_max": 164.0
   }
  },
- "mis_a_jour": "2026-12-09T09:46:04+01:00",
+ "mis_a_jour": "2026-12-10T08:04:41+01:00",
  "derniere_fenetre": {
-  "debut": "2026-11-30",
-  "fin": "2026-12-09"
+  "debut": "2026-12-01",
+  "fin": "2026-12-10"
  }
 }
