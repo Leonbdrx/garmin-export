@@ -933,9 +933,9 @@
    "vfc_nuit_ms": 85,
    "fc_repos_bpm": 41,
    "sommeil_h": 7.44,
-   "stress_moyen": 12,
+   "stress_moyen": 14,
    "body_battery_max": 94,
-   "pas": 56
+   "pas": 257
   }
  },
  "seances": {
@@ -2825,7 +2825,7 @@
    "fc_max": 160.0
   }
  },
- "mis_a_jour": "2026-12-11T07:58:20+01:00",
+ "mis_a_jour": "2026-12-11T09:38:42+01:00",
  "derniere_fenetre": {
   "debut": "2026-12-02",
   "fin": "2026-12-11"

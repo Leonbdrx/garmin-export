@@ -751,7 +751,7 @@
   ],
   "bodyBatteryDynamicFeedbackEvent": {
    "bodyBatteryLevel": "HIGH",
-   "eventTimestampGmt": "2026-12-11T06:11:48.0",
+   "eventTimestampGmt": "2026-12-11T07:16:42.0",
    "feedbackLongType": "EARLY_MORNING_HIGH_MODERATE_GOOD_RECOVERY_SCORE_HIGH_BB_YESTERDAY_MORNING",
    "feedbackShortType": null
   },
@@ -771,31 +771,31 @@
     25
    ],
    [
-    1796952240000,
-    54
+    1796953860000,
+    60
    ],
    [
-    1796952420000,
-    54
+    1796954220000,
+    60
    ],
    [
-    1796960520000,
-    80
-   ],
-   [
-    1796961240000,
-    81
+    1796964660000,
+    88
    ],
    [
     1796968440000,
     94
+   ],
+   [
+    1796974560000,
+    85
    ]
   ],
-  "charged": 71,
+  "charged": 72,
   "date": "2026-12-11",
-  "drained": 3,
-  "endTimestampGMT": "2026-12-11T06:16:00.0",
-  "endTimestampLocal": "2026-12-11T07:16:00.0",
+  "drained": 12,
+  "endTimestampGMT": "2026-12-11T07:44:00.0",
+  "endTimestampLocal": "2026-12-11T08:44:00.0",
   "startTimestampGMT": "2026-12-10T23:00:00.0",
   "startTimestampLocal": "2026-12-11T00:00:00.0"
  }
