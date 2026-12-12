@@ -1084,6 +1084,7 @@
   "autoSleepEndTimestampGMT": null,
   "autoSleepStartTimestampGMT": null,
   "averageRespirationValue": 12.0,
+  "averageSpO2HRSleep": 54.0,
   "averageSpO2Value": 96.0,
   "avgHeartRate": 51.0,
   "avgSleepStress": 15.0,

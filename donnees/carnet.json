@@ -933,7 +933,7 @@
    "vfc_nuit_ms": 85,
    "fc_repos_bpm": 41,
    "sommeil_h": 7.44,
-   "stress_moyen": 23,
+   "stress_moyen": 25,
    "body_battery_max": 94,
    "pas": 10743
   },
@@ -941,8 +941,9 @@
    "vfc_nuit_ms": 80,
    "fc_repos_bpm": 47,
    "sommeil_h": 7.57,
-   "stress_moyen": 18,
-   "body_battery_max": 88
+   "stress_moyen": 19,
+   "body_battery_max": 88,
+   "pas": 49
   }
  },
  "seances": {
@@ -2845,7 +2846,7 @@
    "fc_max": 176.0
   }
  },
- "mis_a_jour": "2026-12-12T07:46:04+01:00",
+ "mis_a_jour": "2026-12-12T09:28:59+01:00",
  "derniere_fenetre": {
   "debut": "2026-12-03",
   "fin": "2026-12-12"

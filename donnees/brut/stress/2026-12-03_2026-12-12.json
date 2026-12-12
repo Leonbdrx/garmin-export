@@ -82,20 +82,20 @@
  {
   "calendarDate": "2026-12-11",
   "values": {
-   "highStressDuration": 1140,
-   "lowStressDuration": 12180,
-   "mediumStressDuration": 3240,
-   "overallStressLevel": 23,
-   "restStressDuration": 37200
+   "highStressDuration": 1500,
+   "lowStressDuration": 15180,
+   "mediumStressDuration": 4140,
+   "overallStressLevel": 25,
+   "restStressDuration": 39840
   }
  },
  {
   "calendarDate": "2026-12-12",
   "values": {
-   "highStressDuration": 1200,
-   "lowStressDuration": 2220,
-   "mediumStressDuration": 360,
-   "overallStressLevel": 18,
+   "highStressDuration": 1320,
+   "lowStressDuration": 2700,
+   "mediumStressDuration": 660,
+   "overallStressLevel": 19,
    "restStressDuration": 20160
   }
  }
