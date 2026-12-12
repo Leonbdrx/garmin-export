@@ -1,0 +1,155 @@
+{
+ "hrvSummaries": [
+  {
+   "baseline": {
+    "balancedLow": 83,
+    "balancedUpper": 98,
+    "lowUpper": 79,
+    "markerValue": 0.5166626
+   },
+   "calendarDate": "2026-12-03",
+   "createTimeStamp": "2026-12-03T06:03:47.610",
+   "feedbackPhrase": "HRV_BALANCED_7",
+   "lastNight5MinHigh": 132,
+   "lastNightAvg": 89,
+   "status": "BALANCED",
+   "weeklyAvg": 91
+  },
+  {
+   "baseline": {
+    "balancedLow": 83,
+    "balancedUpper": 98,
+    "lowUpper": 80,
+    "markerValue": 0.48332214
+   },
+   "calendarDate": "2026-12-04",
+   "createTimeStamp": "2026-12-04T06:13:15.180",
+   "feedbackPhrase": "HRV_BALANCED_8",
+   "lastNight5MinHigh": 133,
+   "lastNightAvg": 89,
+   "status": "BALANCED",
+   "weeklyAvg": 90
+  },
+  {
+   "baseline": {
+    "balancedLow": 83,
+    "balancedUpper": 98,
+    "lowUpper": 80,
+    "markerValue": 0.5166626
+   },
+   "calendarDate": "2026-12-05",
+   "createTimeStamp": "2026-12-05T07:43:19.820",
+   "feedbackPhrase": "HRV_BALANCED_5",
+   "lastNight5MinHigh": 125,
+   "lastNightAvg": 89,
+   "status": "BALANCED",
+   "weeklyAvg": 91
+  },
+  {
+   "baseline": {
+    "balancedLow": 83,
+    "balancedUpper": 98,
+    "lowUpper": 80,
+    "markerValue": 0.48332214
+   },
+   "calendarDate": "2026-12-06",
+   "createTimeStamp": "2026-12-06T06:53:40.275",
+   "feedbackPhrase": "HRV_BALANCED_6",
+   "lastNight5MinHigh": 115,
+   "lastNightAvg": 84,
+   "status": "BALANCED",
+   "weeklyAvg": 90
+  },
+  {
+   "baseline": {
+    "balancedLow": 83,
+    "balancedUpper": 98,
+    "lowUpper": 80,
+    "markerValue": 0.48332214
+   },
+   "calendarDate": "2026-12-07",
+   "createTimeStamp": "2026-12-07T06:04:28.284",
+   "feedbackPhrase": "HRV_BALANCED_7",
+   "lastNight5MinHigh": 141,
+   "lastNightAvg": 95,
+   "status": "BALANCED",
+   "weeklyAvg": 90
+  },
+  {
+   "baseline": {
+    "balancedLow": 83,
+    "balancedUpper": 98,
+    "lowUpper": 80,
+    "markerValue": 0.48332214
+   },
+   "calendarDate": "2026-12-08",
+   "createTimeStamp": "2026-12-08T06:03:04.307",
+   "feedbackPhrase": "HRV_BALANCED_8",
+   "lastNight5MinHigh": 121,
+   "lastNightAvg": 88,
+   "status": "BALANCED",
+   "weeklyAvg": 90
+  },
+  {
+   "baseline": {
+    "balancedLow": 83,
+    "balancedUpper": 98,
+    "lowUpper": 80,
+    "markerValue": 0.4166565
+   },
+   "calendarDate": "2026-12-09",
+   "createTimeStamp": "2026-12-09T06:04:07.491",
+   "feedbackPhrase": "HRV_BALANCED_3",
+   "lastNight5MinHigh": 135,
+   "lastNightAvg": 81,
+   "status": "BALANCED",
+   "weeklyAvg": 88
+  },
+  {
+   "baseline": {
+    "balancedLow": 84,
+    "balancedUpper": 98,
+    "lowUpper": 80,
+    "markerValue": 0.39285278
+   },
+   "calendarDate": "2026-12-10",
+   "createTimeStamp": "2026-12-10T06:03:37.524",
+   "feedbackPhrase": "HRV_BALANCED_6",
+   "lastNight5MinHigh": 133,
+   "lastNightAvg": 87,
+   "status": "BALANCED",
+   "weeklyAvg": 88
+  },
+  {
+   "baseline": {
+    "balancedLow": 84,
+    "balancedUpper": 98,
+    "lowUpper": 80,
+    "markerValue": 0.35713196
+   },
+   "calendarDate": "2026-12-11",
+   "createTimeStamp": "2026-12-11T06:11:19.209",
+   "feedbackPhrase": "HRV_BALANCED_7",
+   "lastNight5MinHigh": 132,
+   "lastNightAvg": 85,
+   "status": "BALANCED",
+   "weeklyAvg": 87
+  },
+  {
+   "baseline": {
+    "balancedLow": 84,
+    "balancedUpper": 98,
+    "lowUpper": 81,
+    "markerValue": 0.3214264
+   },
+   "calendarDate": "2026-12-12",
+   "createTimeStamp": "2026-12-12T06:34:52.127",
+   "feedbackPhrase": "HRV_BALANCED_3",
+   "lastNight5MinHigh": 119,
+   "lastNightAvg": 80,
+   "status": "BALANCED",
+   "weeklyAvg": 86
+  }
+ ],
+ "userProfilePk": 120149354
+}
