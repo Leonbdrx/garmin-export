@@ -1109,8 +1109,8 @@
       "shortFeedback": "IMPROVING_AEROBIC_ENDURANCE"
      }
     ],
-    "chargedValue": 61,
-    "drainedValue": 82,
+    "chargedValue": 62,
+    "drainedValue": 83,
     "dynamicFeedbackEvent": {
      "bodyBatteryLevel": "LOW",
      "eventTimestampGmt": "2026-12-12T20:05:00.0",
@@ -1131,8 +1131,8 @@
    "calendarDate": "2026-12-12",
    "calories": {
     "burnedActive": 1344,
-    "burnedResting": 1982,
-    "burnedTotal": 3326,
+    "burnedResting": 2026,
+    "burnedTotal": 3370,
     "consumedGoal": 2140,
     "consumedRemaining": 3484
    },
@@ -1167,23 +1167,23 @@
     },
     "pushes": {},
     "steps": {
-     "distanceInMeters": 24480.0,
+     "distanceInMeters": 24502.0,
      "goal": 20000,
-     "value": 25634
+     "value": 25662
     }
    },
    "pulseOx": {
-    "avgAltitudeInMeters": 59.0,
+    "avgAltitudeInMeters": 58.0,
     "avgValue": 96,
-    "latestTimestampGmt": "2026-12-12T22:29:00.0",
-    "latestTimestampLocal": "2026-12-12T23:29:00.0",
-    "latestValue": 100,
+    "latestTimestampGmt": "2026-12-12T23:00:00.0",
+    "latestTimestampLocal": "2026-12-13T00:00:00.0",
+    "latestValue": 91,
     "minValue": 81
    },
    "respiration": {
     "algorithmVersion": 200,
     "avgValue": 16,
-    "latestTimestampGmt": "2026-12-12T22:29:00.0",
+    "latestTimestampGmt": "2026-12-12T22:59:00.0",
     "latestValue": 10,
     "maxValue": 36,
     "minValue": 7
@@ -1191,30 +1191,145 @@
    "source": "garmin",
    "stress": {
     "activityDurationInMillis": 11460000,
-    "activityProportion": 0.14,
+    "activityProportion": 0.13,
     "avgLevel": 47,
     "highStressDurationInMillis": 14880000,
-    "highStressProportion": 0.18,
-    "lowStressDurationInMillis": 7740000,
-    "lowStressProportion": 0.09,
+    "highStressProportion": 0.17,
+    "lowStressDurationInMillis": 8880000,
+    "lowStressProportion": 0.1,
     "maxLevel": 99,
-    "mediumStressDurationInMillis": 14100000,
-    "mediumStressProportion": 0.17,
+    "mediumStressDurationInMillis": 14160000,
+    "mediumStressProportion": 0.16,
     "qualifier": "stressful",
-    "restDurationInMillis": 21540000,
+    "restDurationInMillis": 21960000,
     "restProportion": 0.25,
-    "totalDurationInMillis": 84480000,
-    "uncategorizedDurationInMillis": 14760000,
+    "totalDurationInMillis": 86280000,
+    "uncategorizedDurationInMillis": 14940000,
     "uncategorizedProportion": 0.17
    },
    "userProfilePk": 120149354,
    "uuid": "9ccc6900-f05c-49a8-8a87-95d1d9d45126",
    "wellnessChronology": {
-    "endTimestampGmt": "2026-12-12T22:29:00.0",
-    "endTimestampLocal": "2026-12-12T23:29:00.0",
+    "endTimestampGmt": "2026-12-12T23:00:00.0",
+    "endTimestampLocal": "2026-12-13T00:00:00.0",
     "startTimestampGmt": "2026-12-11T23:00:00.0",
     "startTimestampLocal": "2026-12-12T00:00:00.0",
-    "totalDurationInMillis": 84540000
+    "totalDurationInMillis": 86400000
+   }
+  },
+  {
+   "bodyBattery": {
+    "activityEvents": [
+     {
+      "bodyBatteryImpact": 72,
+      "deviceId": 3462759976,
+      "durationInMillis": 32340000,
+      "eventStartTimeGmt": "2026-12-12T22:56:20.0",
+      "eventStartTimeLocal": "2026-12-12T23:56:20.0",
+      "eventType": "SLEEP",
+      "feedbackType": "NONE",
+      "shortFeedback": "NONE"
+     }
+    ],
+    "chargedValue": 73,
+    "drainedValue": 0,
+    "dynamicFeedbackEvent": {
+     "bodyBatteryLevel": "MODERATE",
+     "eventTimestampGmt": "2026-12-13T07:56:26.0",
+     "feedbackLongType": "EARLY_MORNING_HIGH_MODERATE_GOOD_SLEEP_DURATION_HIGH_BB_YESTERDAY_MORNING"
+    },
+    "endOfDayDynamicFeedbackEvent": {
+     "bodyBatteryLevel": "HIGH",
+     "eventTimestampGmt": "2026-12-13T01:47:40.0",
+     "feedbackLongType": "SLEEP_TIME_PASSED_STRESSFUL_AND_INTENSIVE_EXERCISE",
+     "feedbackShortType": "SLEEP_TIME_PASSED_STRESSFUL_AND_INTENSIVE_EXERCISE"
+    },
+    "featureVersion": "3.0",
+    "latestValue": 79,
+    "maxValue": 79,
+    "minValue": 6
+   },
+   "calendarDate": "2026-12-13",
+   "calories": {
+    "burnedActive": 0,
+    "burnedResting": 768,
+    "burnedTotal": 768,
+    "consumedGoal": 2140,
+    "consumedRemaining": 2140
+   },
+   "heartRate": {
+    "maxValue": 85,
+    "minValue": 42,
+    "restingValue": 47
+   },
+   "hydration": {},
+   "includesActivityData": false,
+   "includesWellnessData": true,
+   "intensityMinutes": {
+    "goal": 360,
+    "moderate": 0,
+    "vigorous": 0
+   },
+   "jetLag": {},
+   "movement": {
+    "floorsAscended": {
+     "distanceInMeters": 0.0,
+     "goal": 0,
+     "value": 0
+    },
+    "floorsDescended": {
+     "distanceInMeters": 0.0,
+     "value": 0
+    },
+    "pushes": {},
+    "steps": {
+     "distanceInMeters": 9.0,
+     "goal": 20000,
+     "value": 11
+    }
+   },
+   "pulseOx": {
+    "avgAltitudeInMeters": 84.0,
+    "avgValue": 95,
+    "latestTimestampGmt": "2026-12-13T05:59:00.0",
+    "latestTimestampLocal": "2026-12-13T06:59:00.0",
+    "latestValue": 98,
+    "minValue": 87
+   },
+   "respiration": {
+    "algorithmVersion": 200,
+    "avgValue": 12,
+    "latestTimestampGmt": "2026-12-13T08:06:00.0",
+    "latestValue": 12,
+    "maxValue": 18,
+    "minValue": 7
+   },
+   "source": "garmin",
+   "stress": {
+    "activityProportion": 0.0,
+    "avgLevel": 16,
+    "highStressDurationInMillis": 360000,
+    "highStressProportion": 0.01,
+    "lowStressDurationInMillis": 2340000,
+    "lowStressProportion": 0.07,
+    "maxLevel": 87,
+    "mediumStressDurationInMillis": 540000,
+    "mediumStressProportion": 0.02,
+    "qualifier": "unknown",
+    "restDurationInMillis": 28080000,
+    "restProportion": 0.86,
+    "totalDurationInMillis": 32760000,
+    "uncategorizedDurationInMillis": 1440000,
+    "uncategorizedProportion": 0.04
+   },
+   "userProfilePk": 120149354,
+   "uuid": "d4f4e450-90bf-45f3-8688-b31c94ee7302",
+   "wellnessChronology": {
+    "endTimestampGmt": "2026-12-13T08:06:00.0",
+    "endTimestampLocal": "2026-12-13T09:06:00.0",
+    "startTimestampGmt": "2026-12-12T23:00:00.0",
+    "startTimestampLocal": "2026-12-13T00:00:00.0",
+    "totalDurationInMillis": 32760000
    }
   }
  ]
