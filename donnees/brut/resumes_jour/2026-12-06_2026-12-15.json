@@ -1237,14 +1237,14 @@
      }
     ],
     "chargedValue": 61,
-    "drainedValue": 1,
+    "drainedValue": 8,
     "dynamicFeedbackEvent": {
      "bodyBatteryLevel": "HIGH",
      "eventTimestampGmt": "2026-12-15T06:57:53.0",
      "feedbackLongType": "EARLY_MORNING_HIGH_MODERATE_GOOD_RECOVERY_SCORE_HIGH_BB_BEFORE_SLEEP"
     },
     "featureVersion": "3.0",
-    "latestValue": 100,
+    "latestValue": 93,
     "maxValue": 100,
     "minValue": 40
    },
@@ -1254,7 +1254,7 @@
     "burnedResting": 675,
     "burnedTotal": 678,
     "consumedGoal": 2140,
-    "consumedRemaining": 2140
+    "consumedRemaining": 2143
    },
    "heartRate": {
     "maxValue": 86,
@@ -1288,7 +1288,7 @@
     }
    },
    "pulseOx": {
-    "avgAltitudeInMeters": 95.0,
+    "avgAltitudeInMeters": 94.0,
     "avgValue": 94,
     "latestTimestampGmt": "2026-12-15T06:00:00.0",
     "latestTimestampLocal": "2026-12-15T07:00:00.0",
@@ -1298,7 +1298,7 @@
    "respiration": {
     "algorithmVersion": 200,
     "avgValue": 12,
-    "latestTimestampGmt": "2026-12-15T06:09:00.0",
+    "latestTimestampGmt": "2026-12-15T07:00:00.0",
     "latestValue": 12,
     "maxValue": 18,
     "minValue": 7
