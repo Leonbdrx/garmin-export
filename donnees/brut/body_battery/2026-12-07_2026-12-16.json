@@ -743,6 +743,15 @@
  {
   "bodyBatteryActivityEvent": [
    {
+    "bodyBatteryImpact": 43,
+    "durationInMilliseconds": 28980000,
+    "eventStartTimeGmt": "2026-12-15T22:00:00.0",
+    "eventType": "SLEEP",
+    "feedbackType": "NONE",
+    "shortFeedback": "NONE",
+    "timezoneOffset": 3600000
+   },
+   {
     "bodyBatteryImpact": 4,
     "durationInMilliseconds": 2460000,
     "eventStartTimeGmt": "2026-12-15T22:11:59.0",
@@ -752,6 +761,12 @@
     "timezoneOffset": 3600000
    }
   ],
+  "bodyBatteryDynamicFeedbackEvent": {
+   "bodyBatteryLevel": "MODERATE",
+   "eventTimestampGmt": "2026-12-16T06:53:35.0",
+   "feedbackLongType": "EARLY_MORNING_HIGH_MODERATE_HIGH_BB_YESTERDAY_MORNING",
+   "feedbackShortType": null
+  },
   "bodyBatteryValueDescriptorDTOList": [
    {
     "bodyBatteryValueDescriptorIndex": 0,
@@ -768,37 +783,37 @@
     14
    ],
    [
-    1797378120000,
-    18
+    1797385500000,
+    23
    ],
    [
-    1797378300000,
-    18
+    1797385680000,
+    25
    ],
    [
-    1797380460000,
-    20
+    1797395580000,
+    56
    ],
    [
-    1797381000000,
-    20
+    1797395760000,
+    56
    ],
    [
-    1797381000000,
-    20
+    1797399900000,
+    63
    ]
   ],
-  "charged": 6,
+  "charged": 49,
   "date": "2026-12-16",
-  "drained": 0,
+  "drained": 6,
   "endOfDayBodyBatteryDynamicFeedbackEvent": {
-   "bodyBatteryLevel": "MODERATE",
-   "eventTimestampGmt": "2026-12-15T23:01:53.0",
-   "feedbackLongType": "SLEEP_TIME_PASSED_STRESSFUL_AND_INTENSIVE_EXERCISE",
-   "feedbackShortType": "SLEEP_TIME_PASSED_STRESSFUL_AND_INTENSIVE_EXERCISE"
+   "bodyBatteryLevel": "HIGH",
+   "eventTimestampGmt": "2026-12-16T01:47:34.0",
+   "feedbackLongType": "SLEEP_TIME_PASSED_STRESSFUL_AND_INACTIVE",
+   "feedbackShortType": "SLEEP_TIME_PASSED_STRESSFUL_AND_INACTIVE"
   },
-  "endTimestampGMT": "2026-12-16T01:10:00.0",
-  "endTimestampLocal": "2026-12-16T02:10:00.0",
+  "endTimestampGMT": "2026-12-16T07:18:00.0",
+  "endTimestampLocal": "2026-12-16T08:18:00.0",
   "startTimestampGMT": "2026-12-15T23:00:00.0",
   "startTimestampLocal": "2026-12-16T00:00:00.0"
  }
