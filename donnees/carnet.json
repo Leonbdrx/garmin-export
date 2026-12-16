@@ -965,9 +965,14 @@
    "vfc_nuit_ms": 91,
    "fc_repos_bpm": 43,
    "sommeil_h": 7.76,
-   "stress_moyen": 9,
+   "stress_moyen": 36,
    "body_battery_max": 100,
-   "pas": 302
+   "pas": 18788
+  },
+  "2026-12-16": {
+   "fc_repos_bpm": 49,
+   "stress_moyen": 30,
+   "body_battery_max": 20
   }
  },
  "seances": {
@@ -2933,11 +2938,37 @@
    "dplus_m": 37.0,
    "fc_moy": 144.0,
    "fc_max": 159.0
+  },
+  "25403163996": {
+   "id": 25403163996,
+   "date": "2026-12-15",
+   "heure": "13:51",
+   "nom": "Course à pied sur tapis roulant",
+   "type_garmin": "treadmill_running",
+   "categorie": "Course",
+   "duree_min": 45.1,
+   "km": 8.4,
+   "dplus_m": null,
+   "fc_moy": 157.0,
+   "fc_max": 173.0
+  },
+  "25406764880": {
+   "id": 25406764880,
+   "date": "2026-12-15",
+   "heure": "19:40",
+   "nom": "Course à pied sur tapis roulant",
+   "type_garmin": "treadmill_running",
+   "categorie": "Course",
+   "duree_min": 35.2,
+   "km": 6.3,
+   "dplus_m": null,
+   "fc_moy": 159.0,
+   "fc_max": 175.0
   }
  },
- "mis_a_jour": "2026-12-15T09:46:01+01:00",
+ "mis_a_jour": "2026-12-16T06:57:29+01:00",
  "derniere_fenetre": {
-  "debut": "2026-12-06",
-  "fin": "2026-12-15"
+  "debut": "2026-12-07",
+  "fin": "2026-12-16"
  }
 }
