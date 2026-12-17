@@ -1241,25 +1241,48 @@
   },
   {
    "bodyBattery": {
-    "chargedValue": 13,
-    "drainedValue": 0,
+    "activityEvents": [
+     {
+      "bodyBatteryImpact": 64,
+      "deviceId": 3462759976,
+      "durationInMillis": 25500000,
+      "eventStartTimeGmt": "2026-12-16T22:56:59.0",
+      "eventStartTimeLocal": "2026-12-16T23:56:59.0",
+      "eventType": "SLEEP",
+      "feedbackType": "NONE",
+      "shortFeedback": "NONE"
+     }
+    ],
+    "chargedValue": 64,
+    "drainedValue": 4,
+    "dynamicFeedbackEvent": {
+     "bodyBatteryLevel": "HIGH",
+     "eventTimestampGmt": "2026-12-17T06:37:09.0",
+     "feedbackLongType": "EARLY_MORNING_HIGH_MODERATE_GOOD_RECOVERY_SCORE"
+    },
+    "endOfDayDynamicFeedbackEvent": {
+     "bodyBatteryLevel": "HIGH",
+     "eventTimestampGmt": "2026-12-16T23:13:15.0",
+     "feedbackLongType": "SLEEP_TIME_PASSED_STRESSFUL_AND_INTENSIVE_EXERCISE",
+     "feedbackShortType": "SLEEP_TIME_PASSED_STRESSFUL_AND_INTENSIVE_EXERCISE"
+    },
     "featureVersion": "3.0",
-    "latestValue": 35,
-    "maxValue": 35,
+    "latestValue": 82,
+    "maxValue": 86,
     "minValue": 22
    },
    "calendarDate": "2026-12-17",
    "calories": {
-    "burnedActive": 0,
-    "burnedResting": 87,
-    "burnedTotal": 87,
+    "burnedActive": 3,
+    "burnedResting": 647,
+    "burnedTotal": 650,
     "consumedGoal": 2140,
-    "consumedRemaining": 2140
+    "consumedRemaining": 2143
    },
    "heartRate": {
-    "maxValue": 69,
-    "minValue": 50,
-    "restingValue": 49
+    "maxValue": 96,
+    "minValue": 43,
+    "restingValue": 48
    },
    "hydration": {},
    "includesActivityData": false,
@@ -1272,9 +1295,9 @@
    "jetLag": {},
    "movement": {
     "floorsAscended": {
-     "distanceInMeters": 0.0,
+     "distanceInMeters": 3.05,
      "goal": 0,
-     "value": 0
+     "value": 1
     },
     "floorsDescended": {
      "distanceInMeters": 0.0,
@@ -1282,50 +1305,54 @@
     },
     "pushes": {},
     "steps": {
-     "goal": 20000
+     "distanceInMeters": 297.0,
+     "goal": 20000,
+     "value": 357
     }
    },
    "pulseOx": {
-    "avgAltitudeInMeters": 49.0,
-    "avgValue": 94,
-    "latestTimestampGmt": "2026-12-17T00:02:00.0",
-    "latestTimestampLocal": "2026-12-17T01:02:00.0",
-    "latestValue": 91,
+    "avgAltitudeInMeters": 76.0,
+    "avgValue": 96,
+    "latestTimestampGmt": "2026-12-17T06:00:00.0",
+    "latestTimestampLocal": "2026-12-17T07:00:00.0",
+    "latestValue": 88,
     "minValue": 88
    },
    "respiration": {
     "algorithmVersion": 200,
-    "avgValue": 13,
-    "latestTimestampGmt": "2026-12-17T00:02:00.0",
-    "latestValue": 7,
-    "maxValue": 15,
-    "minValue": 7
+    "avgValue": 12,
+    "latestTimestampGmt": "2026-12-17T06:37:00.0",
+    "latestValue": 11,
+    "maxValue": 18,
+    "minValue": 6
    },
    "source": "garmin",
    "stress": {
-    "activityProportion": 0.0,
-    "avgLevel": 18,
-    "highStressProportion": 0.0,
-    "lowStressDurationInMillis": 120000,
-    "lowStressProportion": 0.03,
-    "maxLevel": 62,
-    "mediumStressDurationInMillis": 120000,
+    "activityDurationInMillis": 660000,
+    "activityProportion": 0.02,
+    "avgLevel": 16,
+    "highStressDurationInMillis": 240000,
+    "highStressProportion": 0.01,
+    "lowStressDurationInMillis": 2760000,
+    "lowStressProportion": 0.1,
+    "maxLevel": 84,
+    "mediumStressDurationInMillis": 720000,
     "mediumStressProportion": 0.03,
     "qualifier": "unknown",
-    "restDurationInMillis": 2820000,
+    "restDurationInMillis": 20880000,
     "restProportion": 0.76,
-    "totalDurationInMillis": 3720000,
-    "uncategorizedDurationInMillis": 660000,
-    "uncategorizedProportion": 0.18
+    "totalDurationInMillis": 27600000,
+    "uncategorizedDurationInMillis": 2340000,
+    "uncategorizedProportion": 0.08
    },
    "userProfilePk": 120149354,
    "uuid": "3bdfe1a1-3f8c-44c1-b91e-94689b6a5b8f",
    "wellnessChronology": {
-    "endTimestampGmt": "2026-12-17T00:02:00.0",
-    "endTimestampLocal": "2026-12-17T01:02:00.0",
+    "endTimestampGmt": "2026-12-17T06:40:00.0",
+    "endTimestampLocal": "2026-12-17T07:40:00.0",
     "startTimestampGmt": "2026-12-16T23:00:00.0",
     "startTimestampLocal": "2026-12-17T00:00:00.0",
-    "totalDurationInMillis": 3720000
+    "totalDurationInMillis": 27600000
    }
   }
  ]
