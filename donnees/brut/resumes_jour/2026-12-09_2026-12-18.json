@@ -1221,25 +1221,48 @@
   },
   {
    "bodyBattery": {
-    "chargedValue": 33,
-    "drainedValue": 0,
+    "activityEvents": [
+     {
+      "bodyBatteryImpact": 70,
+      "deviceId": 3462759976,
+      "durationInMillis": 24540000,
+      "eventStartTimeGmt": "2026-12-17T22:52:22.0",
+      "eventStartTimeLocal": "2026-12-17T23:52:22.0",
+      "eventType": "SLEEP",
+      "feedbackType": "NONE",
+      "shortFeedback": "NONE"
+     }
+    ],
+    "chargedValue": 69,
+    "drainedValue": 4,
+    "dynamicFeedbackEvent": {
+     "bodyBatteryLevel": "HIGH",
+     "eventTimestampGmt": "2026-12-18T06:20:26.0",
+     "feedbackLongType": "EARLY_MORNING_HIGH_MODERATE_GOOD_RECOVERY_SCORE_HIGH_BB_YESTERDAY_MORNING"
+    },
+    "endOfDayDynamicFeedbackEvent": {
+     "bodyBatteryLevel": "HIGH",
+     "eventTimestampGmt": "2026-12-17T23:54:53.0",
+     "feedbackLongType": "SLEEP_TIME_PASSED_STRESSFUL_AND_INTENSIVE_EXERCISE",
+     "feedbackShortType": "SLEEP_TIME_PASSED_STRESSFUL_AND_INTENSIVE_EXERCISE"
+    },
     "featureVersion": "3.0",
-    "latestValue": 51,
-    "maxValue": 51,
+    "latestValue": 83,
+    "maxValue": 87,
     "minValue": 18
    },
    "calendarDate": "2026-12-18",
    "calories": {
-    "burnedActive": 0,
-    "burnedResting": 246,
-    "burnedTotal": 246,
+    "burnedActive": 4,
+    "burnedResting": 651,
+    "burnedTotal": 655,
     "consumedGoal": 2140,
-    "consumedRemaining": 2140
+    "consumedRemaining": 2144
    },
    "heartRate": {
-    "maxValue": 68,
-    "minValue": 47,
-    "restingValue": 49
+    "maxValue": 95,
+    "minValue": 44,
+    "restingValue": 47
    },
    "hydration": {},
    "includesActivityData": false,
@@ -1257,54 +1280,59 @@
      "value": 0
     },
     "floorsDescended": {
-     "distanceInMeters": 0.0,
-     "value": 0
+     "distanceInMeters": 6.12,
+     "value": 2
     },
     "pushes": {},
     "steps": {
-     "goal": 20000
+     "distanceInMeters": 235.0,
+     "goal": 20000,
+     "value": 298
     }
    },
    "pulseOx": {
-    "avgAltitudeInMeters": 172.0,
-    "avgValue": 94,
-    "latestTimestampGmt": "2026-12-18T01:55:00.0",
-    "latestTimestampLocal": "2026-12-18T02:55:00.0",
+    "avgAltitudeInMeters": 186.0,
+    "avgValue": 95,
+    "latestTimestampGmt": "2026-12-18T05:59:00.0",
+    "latestTimestampLocal": "2026-12-18T06:59:00.0",
     "latestValue": 98,
-    "minValue": 85
+    "minValue": 78
    },
    "respiration": {
     "algorithmVersion": 200,
     "avgValue": 12,
-    "latestTimestampGmt": "2026-12-18T01:55:00.0",
-    "latestValue": 13,
-    "maxValue": 15,
-    "minValue": 8
+    "latestTimestampGmt": "2026-12-18T06:39:00.0",
+    "latestValue": 10,
+    "maxValue": 17,
+    "minValue": 6
    },
    "source": "garmin",
    "stress": {
-    "activityProportion": 0.0,
-    "avgLevel": 13,
+    "activityDurationInMillis": 840000,
+    "activityProportion": 0.03,
+    "avgLevel": 14,
+    "highStressDurationInMillis": 120000,
     "highStressProportion": 0.0,
-    "lowStressDurationInMillis": 660000,
+    "lowStressDurationInMillis": 1800000,
     "lowStressProportion": 0.06,
-    "maxLevel": 45,
-    "mediumStressProportion": 0.0,
+    "maxLevel": 87,
+    "mediumStressDurationInMillis": 600000,
+    "mediumStressProportion": 0.02,
     "qualifier": "unknown",
-    "restDurationInMillis": 9720000,
-    "restProportion": 0.93,
-    "totalDurationInMillis": 10500000,
-    "uncategorizedDurationInMillis": 120000,
-    "uncategorizedProportion": 0.01
+    "restDurationInMillis": 23460000,
+    "restProportion": 0.84,
+    "totalDurationInMillis": 27780000,
+    "uncategorizedDurationInMillis": 960000,
+    "uncategorizedProportion": 0.03
    },
    "userProfilePk": 120149354,
    "uuid": "205d2468-f32d-462a-8302-aa7ef152b73c",
    "wellnessChronology": {
-    "endTimestampGmt": "2026-12-18T01:55:00.0",
-    "endTimestampLocal": "2026-12-18T02:55:00.0",
+    "endTimestampGmt": "2026-12-18T06:43:00.0",
+    "endTimestampLocal": "2026-12-18T07:43:00.0",
     "startTimestampGmt": "2026-12-17T23:00:00.0",
     "startTimestampLocal": "2026-12-18T00:00:00.0",
-    "totalDurationInMillis": 10500000
+    "totalDurationInMillis": 27780000
    }
   }
  ]
