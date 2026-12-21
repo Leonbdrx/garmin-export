@@ -1,1 +1,27 @@
-null
+{
+ "endTimestampGMT": "2026-12-20T12:51:28.0",
+ "endTimestampLocal": "2026-12-20T13:51:28.0",
+ "hrvReadings": [],
+ "hrvSummary": {
+  "baseline": {
+   "balancedLow": 84,
+   "balancedUpper": 97,
+   "lowUpper": 81,
+   "markerValue": 0.25
+  },
+  "calendarDate": "2026-12-20",
+  "createTimeStamp": "2026-12-20T12:51:28.722",
+  "feedbackPhrase": "HRV_BALANCED_8",
+  "lastNight5MinHigh": null,
+  "lastNightAvg": null,
+  "status": "BALANCED",
+  "weeklyAvg": 84
+ },
+ "sleepEndTimestampGMT": null,
+ "sleepEndTimestampLocal": null,
+ "sleepStartTimestampGMT": null,
+ "sleepStartTimestampLocal": null,
+ "startTimestampGMT": "2026-12-20T12:51:26.0",
+ "startTimestampLocal": "2026-12-20T13:51:26.0",
+ "userProfilePk": 120149354
+}
