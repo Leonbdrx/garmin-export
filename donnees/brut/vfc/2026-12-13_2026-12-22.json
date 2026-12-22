@@ -134,6 +134,21 @@
    "lastNightAvg": 77,
    "status": "BALANCED",
    "weeklyAvg": 84
+  },
+  {
+   "baseline": {
+    "balancedLow": 84,
+    "balancedUpper": 97,
+    "lowUpper": 80,
+    "markerValue": 0.25
+   },
+   "calendarDate": "2026-12-22",
+   "createTimeStamp": "2026-12-22T06:07:06.298",
+   "feedbackPhrase": "HRV_BALANCED_6",
+   "lastNight5MinHigh": 122,
+   "lastNightAvg": 91,
+   "status": "BALANCED",
+   "weeklyAvg": 84
   }
  ],
  "userProfilePk": 120149354

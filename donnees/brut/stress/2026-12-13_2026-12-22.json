@@ -93,10 +93,10 @@
   "calendarDate": "2026-12-22",
   "values": {
    "highStressDuration": null,
-   "lowStressDuration": 60,
-   "mediumStressDuration": null,
-   "overallStressLevel": 11,
-   "restStressDuration": 6180
+   "lowStressDuration": 360,
+   "mediumStressDuration": 120,
+   "overallStressLevel": 8,
+   "restStressDuration": 24660
   }
  }
 ]
