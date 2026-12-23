@@ -1017,11 +1017,19 @@
   },
   "2026-12-22": {
    "fc_repos_bpm": 45,
-   "stress_moyen": 8,
+   "stress_moyen": 24,
    "body_battery_max": 99,
    "vfc_nuit_ms": 91,
    "sommeil_h": 7.38,
-   "pas": 45
+   "pas": 12044
+  },
+  "2026-12-23": {
+   "vfc_nuit_ms": 96,
+   "fc_repos_bpm": 44,
+   "sommeil_h": 7.97,
+   "stress_moyen": 15,
+   "body_battery_max": 100,
+   "pas": 2503
   }
  },
  "seances": {
@@ -3065,11 +3073,50 @@
    "dplus_m": 151.0,
    "fc_moy": 148.0,
    "fc_max": 170.0
+  },
+  "25475797217": {
+   "id": 25475797217,
+   "date": "2026-12-22",
+   "heure": "18:27",
+   "nom": "Course à pied sur tapis roulant",
+   "type_garmin": "treadmill_running",
+   "categorie": "Course",
+   "duree_min": 30.0,
+   "km": 4.6,
+   "dplus_m": null,
+   "fc_moy": 142.0,
+   "fc_max": 150.0
+  },
+  "25475926241": {
+   "id": 25475926241,
+   "date": "2026-12-22",
+   "heure": "18:59",
+   "nom": "Stepper",
+   "type_garmin": "stair_climbing",
+   "categorie": "Stepper",
+   "duree_min": 10.0,
+   "km": null,
+   "dplus_m": null,
+   "fc_moy": 138.0,
+   "fc_max": 145.0
+  },
+  "25476056886": {
+   "id": 25476056886,
+   "date": "2026-12-22",
+   "heure": "19:11",
+   "nom": "Course à pied sur tapis roulant",
+   "type_garmin": "treadmill_running",
+   "categorie": "Course",
+   "duree_min": 10.0,
+   "km": 1.5,
+   "dplus_m": null,
+   "fc_moy": 137.0,
+   "fc_max": 143.0
   }
  },
- "mis_a_jour": "2026-12-22T08:49:30+01:00",
+ "mis_a_jour": "2026-12-23T13:27:52+01:00",
  "derniere_fenetre": {
-  "debut": "2026-12-13",
-  "fin": "2026-12-22"
+  "debut": "2026-12-14",
+  "fin": "2026-12-23"
  }
 }
