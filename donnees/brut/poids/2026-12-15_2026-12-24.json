@@ -1,0 +1,18 @@
+{
+ "dailyWeightSummaries": [],
+ "nextDateWeight": null,
+ "previousDateWeight": null,
+ "totalAverage": {
+  "bmi": null,
+  "bodyFat": null,
+  "bodyWater": null,
+  "boneMass": null,
+  "from": 1797292800000,
+  "metabolicAge": null,
+  "muscleMass": null,
+  "physiqueRating": null,
+  "until": 1798156799999,
+  "visceralFat": null,
+  "weight": null
+ }
+}
