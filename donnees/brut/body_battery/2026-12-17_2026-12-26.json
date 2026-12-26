@@ -751,37 +751,37 @@
     31
    ],
    [
-    1798252200000,
-    70
+    1798253280000,
+    74
    ],
    [
-    1798252560000,
-    71
+    1798253640000,
+    75
    ],
    [
     1798262820000,
     100
    ],
    [
-    1798265520000,
+    1798267680000,
     100
    ],
    [
-    1798275960000,
-    78
+    1798281000000,
+    71
    ]
   ],
   "charged": 69,
   "date": "2026-12-26",
-  "drained": 22,
+  "drained": 29,
   "endOfDayBodyBatteryDynamicFeedbackEvent": {
    "bodyBatteryLevel": "HIGH",
    "eventTimestampGmt": "2026-12-25T23:30:25.0",
    "feedbackLongType": "SLEEP_TIME_PASSED_RECOVERING_AND_EXERCISE",
    "feedbackShortType": "SLEEP_TIME_PASSED_RECOVERING_AND_EXERCISE"
   },
-  "endTimestampGMT": "2026-12-26T09:40:00.0",
-  "endTimestampLocal": "2026-12-26T10:40:00.0",
+  "endTimestampGMT": "2026-12-26T10:35:00.0",
+  "endTimestampLocal": "2026-12-26T11:35:00.0",
   "startTimestampGMT": "2026-12-25T23:00:00.0",
   "startTimestampLocal": "2026-12-26T00:00:00.0"
  }
